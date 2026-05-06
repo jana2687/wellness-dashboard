@@ -1,0 +1,47 @@
+:root {
+    --main-color: rgb(93, 118, 139);
+    --main2-color: rgb(200, 179, 155);
+    --light-color: #F8EFE5;
+    --dark-color: rgb(35, 58, 78);
+    --text-muted-c: rgb(122, 143, 158);
+    --offWight-color: rgb(248, 246, 243);
+    --border-light: rgba(93, 118, 139, 0.12);
+    --shadow-soft: 0 8px 40px rgba(93, 118, 139, 0.10);
+    --p-color: #6c7a89;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Sansita Swashed", system-ui;
+}
+
+body {
+    font-family: "Oswald", sans-serif;
+    background-color: var(--light-color);
+    /* padding: 50px 0px;
+    height: 100vh; */
+}
+
+body>* {
+    margin: 0px;
+}
+
+.main {
+    margin-top: 60px;
+    padding-bottom: 60px;
+}
+
+.heading h2 {
+    font-size: 42px;
+    color: var(--dark-color);
+    margin-bottom: 10px;
+}
+
+.heading p {
+    font-size: 18px;
+    color: var(--p-color);
+}
